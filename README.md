@@ -1,2 +1,2 @@
 # sql2postgres
-SQL Server to PostgreSQL migration
+This is a prototype sink connector which consumes Kafka event messages and targets a Postgres database via JDBC.  Some needed data might be missing as the prototype serves as a template.
